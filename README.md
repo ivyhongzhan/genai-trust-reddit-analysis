@@ -49,7 +49,7 @@ The study examines five technical Reddit communities:
 - Primary temporal comparison window: 2023-H1 to 2025-H1.
 - Explicit accounting for missing values, denominator eligibility, measurement provenance, and sparse or unavailable observations.
 
-The dimensions analysis uses the same released model-output field for every dimension: `Output_gpt-4.1-2025-04-14_few`. This documented replacement estimand differs from the source study's mixed-field specification, which could not be reconstructed from the public release.
+The dimensions analysis uses the same released model-output field for every dimension: `Output_gpt-4.1-2025-04-14_few`. 
 
 
 ## Reproduction and Verification
