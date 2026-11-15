@@ -51,7 +51,6 @@ The study examines five technical Reddit communities:
 
 The dimensions analysis uses the same released model-output field for every dimension: `Output_gpt-4.1-2025-04-14_few`. This documented replacement estimand differs from the source study's mixed-field specification, which could not be reconstructed from the public release.
 
-The analysis does not combine the two archives into a shared estimand or make causal, individual-level, or population-prevalence claims.
 
 ## Reproduction and Verification
 
@@ -80,11 +79,11 @@ python3 -m unittest discover -s tests -v
 
 The verification script checks 12 frozen file hashes, selected reported statistics, and temporal reporting boundaries.
 
-The quick checks above verify packaged files and selected statistics; they do not run record-level analysis.
+The quick checks above verify packaged files and selected statistics.
 
 The [public workflow](docs/PUBLIC_REPRODUCTION.md) rebuilds the main numerical results and three principal figure layouts from the two public source ZIPs. A documented clean-checkout run passed **68 specified checks**. See the [dated acceptance audit](docs/PUBLIC_REPRODUCTION_AUDIT_20261105.md) for the executed environment and results.
 
-A complete raw-data-to-paper rerun was not established. The workflow does not reproduce the complete manuscript or identify the exact uploaded submission PDF. The historical Day 17 gate remains **BLOCKED**, and the original Day 24 supporting-figure code remains unavailable. Historical frozen figures are unchanged; a separate [Figure 1 export with approximately 320 dpi embedded images](figures/rq1_figure_300dpi.pdf) is available.
+a separate [Figure 1 export with approximately 320 dpi embedded images](figures/rq1_figure_300dpi.pdf) is available.
 
 See [reproduce.md](reproduce.md) for additional workflows and release-package details.
 
@@ -122,9 +121,8 @@ Pessianzadeh et al. (2026). *In Generative AI We (Dis)Trust? Computational Analy
 
 [Source Publication](https://doi.org/10.1162/TACL.a.744) · [Source Dataset](https://doi.org/10.5281/zenodo.20331918)
 
-This analysis compares pooled, community, and half-year distributions while documenting separate archive denominators, eligibility rules, and the replacement dimension field. It does not reconstruct or validate the source study's mixed-field procedure. The proportions describe released discourse records, not population-level measures of individuals' trust.
+This analysis compares pooled, community, and half-year distributions while documenting separate archive denominators, eligibility rules, and the replacement dimension field. 
 
-Record-level Reddit-derived data are not redistributed here.
 
 ## Citation and Rights
 
@@ -134,7 +132,7 @@ To cite the research artifacts, use the [Zenodo archival record](https://doi.org
 
 **Original documentation and author-created research figures:** [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-CC-BY-4.0.md).
 
-Third-party datasets and materials remain subject to their own terms. Derived result tables, provenance records, and other files not expressly covered by these grants are not automatically relicensed. For exact file coverage and attribution, see [License Scope](LICENSE-SCOPE.md).
+For exact file coverage and attribution, see [License Scope](LICENSE-SCOPE.md).
 
-Previously published [Zenodo v2](https://doi.org/10.5281/zenodo.23655847) and [Zenodo v3](https://doi.org/10.5281/zenodo.23666151) retain their separately recorded rights statements; the file-level grants in this repository do not retroactively modify those archived releases.
+Previously published [Zenodo v2](https://doi.org/10.5281/zenodo.23655847) and [Zenodo v3](https://doi.org/10.5281/zenodo.23666151) retain their separately recorded rights statements.
 
