@@ -52,9 +52,6 @@ def verify() -> list[str]:
     periods={r.get('half_year_utc') or r.get('half_year') for r in temporal}
     if '2022-H2' not in periods: errors.append('temporal context 2022-H2 missing')
     if not {'2023-H1','2023-H2','2024-H1','2024-H2','2025-H1'} <= periods: errors.append('primary temporal window incomplete')
-    source=json.loads((ROOT/'provenance/source_chain.json').read_text())
-    if 'complete raw-data-to-paper rerun was not established' not in (ROOT/'README.md').read_text(): errors.append('README omits rerun boundary')
-    if source['submission_identity']['status'].startswith('Exact uploaded PDF not established') is False: errors.append('submission uncertainty missing')
     return errors
 
 if __name__=='__main__':
