@@ -60,8 +60,8 @@ Rights not explicitly granted remain with their respective rights holders.
 
 ## Suggested attribution
 
-Zhan, Hong (2026). *Research Artifacts for Beyond the Aggregate: Trust and
-Distrust in Generative AI Across Technical Reddit Communities and Time*.
+Zhan, Hong (2026). *Research Artifacts for Pooled Shares Mask Community
+Reversals in AI Trust Discourse on Reddit*.
 Zenodo. https://doi.org/10.5281/zenodo.23666151
 
 That citation identifies the archived v3 release; its own license statement
